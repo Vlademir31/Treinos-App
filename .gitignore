@@ -1,0 +1,31 @@
+﻿# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+
+# Node.js
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Ambiente e credenciais
+.env
+.env.*
+!.env.example
+secrets/
+*.pfx
+*.p12
+
+# IDE
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
