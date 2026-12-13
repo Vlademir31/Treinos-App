@@ -25,10 +25,35 @@
 
 ## 3. Backend
 
+### 3.1 Domínio
+
 - [x] Projeto TreinosApp.Domain criado.
 - [x] Projeto adicionado à solução.
 - [x] Classe genérica inicial removida.
 - [x] Compilação do domínio validada.
+
+### 3.2 Aplicação
+
+- [x] Projeto TreinosApp.Application criado.
+- [x] Projeto adicionado à solução.
+- [x] Referência ao TreinosApp.Domain configurada.
+- [x] Classe genérica inicial removida.
+- [x] Estrutura inicial de diretórios criada.
+- [x] Compilação da solução validada.
+
+Estrutura inicial:
+
+```text
+TreinosApp.Application/
+├── Abstractions/
+│   ├── Persistence/
+│   └── Services/
+├── Features/
+├── DependencyInjection/
+└── TreinosApp.Application.csproj
+```
+
+Ainda não foram implementados contratos, casos de uso ou serviços.
 
 ## 4. Documentação
 
@@ -36,24 +61,30 @@
 - [x] ARQUITETURA.md inicial.
 - [x] DECISOES.md inicial.
 - [x] PROGRESSO.md inicial.
+- [x] Documentação atualizada após a criação da camada Application.
 
 ## 5. Situação atual
 
-O projeto de domínio existe e compila corretamente.
+Projetos existentes:
+- TreinosApp.Domain.
+- TreinosApp.Application.
+
+A solução compila corretamente.
 
 Ainda não foram implementados:
 - Entidades de domínio.
 - Regras de negócio.
-- Camada de aplicação.
+- Casos de uso.
+- Contratos de persistência.
 - API.
 - Infraestrutura de persistência.
-- Integração com PostgreSQL.
+- Integração da aplicação com PostgreSQL.
 - Frontend.
 - Testes automatizados.
 
 ## 6. Próxima etapa
 
-Definir e criar a estrutura do projeto de aplicação (TreinosApp.Application), respeitando a independência do domínio e registrando suas dependências de forma controlada.
+Planejar e criar o projeto da API (TreinosApp.Api), integrado à solução e à camada Application, mantendo as responsabilidades e dependências arquiteturais definidas.
 
 ## 7. Versionamento e GitHub
 
@@ -64,6 +95,7 @@ Definir e criar a estrutura do projeto de aplicação (TreinosApp.Application), 
 - [x] Repositório remoto origin configurado.
 - [x] Branch main publicada no GitHub.
 - [x] Rastreamento origin/main configurado.
+- [x] Documentação da publicação inicial registrada no commit 375239b.
 
 Repositório:
 https://github.com/Vlademir31/Treinos-App

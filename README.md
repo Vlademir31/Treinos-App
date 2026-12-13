@@ -26,7 +26,12 @@ Aplicativo multiplataforma para organização e acompanhamento de treinos, evolu
 
 ## Estado atual
 
-A solução .NET foi criada e o projeto TreinosApp.Domain foi compilado com sucesso.
+A solução .NET contém dois projetos:
+
+- `TreinosApp.Domain`: camada de domínio criada e compilada.
+- `TreinosApp.Application`: camada de aplicação criada, referenciada ao Domain e compilada.
+
+A estrutura inicial da camada Application foi criada, mas ainda não contém casos de uso ou contratos implementados.
 
 Consulte `docs/PROGRESSO.md` para acompanhar o desenvolvimento.
 
