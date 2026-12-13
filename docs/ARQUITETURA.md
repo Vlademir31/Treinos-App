@@ -2,59 +2,78 @@
 
 ## 1. Visão geral
 
-O sistema será organizado em frontend, backend e banco de dados, com separação de responsabilidades e dependências controladas.
+O TreinosApp será uma aplicação multiplataforma para Web, Android e iOS, organizada em frontend, backend e banco de dados.
+
+A arquitetura deverá manter responsabilidades separadas, dependências controladas, segurança, integridade dos dados e possibilidade de evolução independente dos componentes.
+
+O projeto é independente de outros sistemas e não deverá compartilhar entidades, regras de negócio ou dependências específicas com outras aplicações.
 
 ## 2. Frontend
 
 Tecnologias definidas:
-- TypeScript
-- React Native
-- Expo
 
-Uma base de código atenderá às plataformas Web, Android e iOS.
+- TypeScript.
+- React Native.
+- Expo.
 
 Diretório: `src/frontend`.
+
+Uma única base de código atenderá:
+
+- Web.
+- Android.
+- iOS.
+
+A interface deverá adaptar navegação e apresentação às características de cada plataforma, mantendo o compartilhamento das funcionalidades sempre que tecnicamente adequado.
 
 A implementação ainda não foi iniciada.
 
 ## 3. Backend
 
 Tecnologias definidas:
-- C#
-- ASP.NET Core
-- .NET 10
 
-O backend será organizado por responsabilidades, mantendo o domínio independente de frameworks, banco de dados e interfaces externas.
+- C#.
+- ASP.NET Core.
+- .NET 10.
 
 Diretório: `src/backend`.
 
-## 4. Domínio
+A solução está organizada em três projetos:
 
-Projeto criado:
-- `TreinosApp.Domain`
+- `TreinosApp.Domain`.
+- `TreinosApp.Application`.
+- `TreinosApp.Api`.
 
-Responsabilidade prevista:
-- Representar conceitos e regras de negócio.
-- Manter independência de infraestrutura.
-- Não depender diretamente do PostgreSQL ou da API.
+### 3.1 Domínio
 
-O projeto foi compilado com sucesso.
+Projeto: `TreinosApp.Domain`.
+
+Responsabilidades previstas:
+
+- Representar entidades e conceitos do negócio.
+- Concentrar regras e invariantes de domínio.
+- Proteger a integridade dos dados.
+- Manter independência de infraestrutura, banco de dados e interfaces externas.
+
+O projeto foi criado e compilado com sucesso.
 
 Ainda não existem entidades ou regras de negócio implementadas.
 
-## 5. Aplicação
+### 3.2 Aplicação
 
-Projeto criado:
-- `TreinosApp.Application`
+Projeto: `TreinosApp.Application`.
 
 Referência configurada:
-- `TreinosApp.Application` depende de `TreinosApp.Domain`.
 
-Responsabilidade prevista:
-- Organizar os casos de uso da aplicação.
-- Orquestrar operações e regras de aplicação.
-- Definir abstrações necessárias para comunicação com recursos externos.
-- Manter as dependências direcionadas ao domínio.
+- `TreinosApp.Application` → `TreinosApp.Domain`.
+
+Responsabilidades previstas:
+
+- Organizar os casos de uso.
+- Orquestrar operações da aplicação.
+- Definir contratos e abstrações necessários.
+- Coordenar o acesso a recursos externos por meio de abstrações.
+- Aplicar as validações pertinentes aos fluxos de aplicação.
 
 Estrutura inicial criada:
 
@@ -68,40 +87,187 @@ TreinosApp.Application/
 └── TreinosApp.Application.csproj
 ```
 
-Os diretórios estão preparados, mas ainda não possuem contratos, serviços ou casos de uso implementados.
+Os diretórios ainda não possuem contratos, serviços ou casos de uso implementados.
 
 O projeto foi compilado com sucesso junto à solução.
 
-## 6. Persistência
+### 3.3 API
 
-Banco definido:
-- PostgreSQL 18.
+Projeto: `TreinosApp.Api`.
 
-Banco de desenvolvimento criado:
-- `app_treinos`.
+Tecnologia: ASP.NET Core Web API com .NET 10.
 
-Usuário exclusivo da aplicação:
-- `app_treinos`.
+Referência configurada:
 
-A conexão da aplicação, os mapeamentos e as migrações ainda não foram implementados.
+- `TreinosApp.Api` → `TreinosApp.Application`.
 
-## 7. Testes
+Responsabilidades previstas:
 
-O diretório `tests` está reservado para os testes automatizados. Os projetos de teste ainda não foram criados.
+- Expor os recursos da aplicação por meio de endpoints HTTP.
+- Receber e validar requisições.
+- Encaminhar operações para a camada Application.
+- Padronizar respostas e tratamento de erros.
+- Disponibilizar documentação dos contratos HTTP.
+- Aplicar mecanismos de autenticação, autorização e segurança quando implementados.
 
-## 8. Infraestrutura
+Configuração inicial realizada:
 
-O diretório `infra` está reservado para configurações e recursos de infraestrutura. Nenhuma implementação foi realizada até o momento.
+- Projeto criado e adicionado à solução.
+- Referência à camada Application configurada.
+- Exemplo padrão de previsão do tempo removido.
+- Documento OpenAPI habilitado em ambiente de desenvolvimento.
+- Redirecionamento HTTP para HTTPS configurado.
 
-## 9. Estado da arquitetura
+Validações realizadas:
+
+- Compilação da solução concluída com sucesso.
+- API executada localmente em `http://localhost:5274`.
+- Documento OpenAPI acessível em `/openapi/v1.json`.
+- Resposta HTTP 200.
+- Documento retornado no formato OpenAPI 3.1.1.
+
+Ainda não existem endpoints funcionais de negócio.
+
+## 4. Direção das dependências
+
+A direção inicial das dependências é:
+
+```text
+TreinosApp.Api
+      |
+      v
+TreinosApp.Application
+      |
+      v
+TreinosApp.Domain
+```
+
+A camada Domain não deverá depender de Application, API, Infrastructure ou de tecnologias específicas de persistência.
+
+A camada Application poderá depender do Domain e definir abstrações para recursos externos.
+
+A implementação de infraestrutura deverá atender aos contratos definidos pelas camadas internas, sem inverter a direção das dependências.
+
+## 5. Persistência
+
+Banco de dados definido: PostgreSQL 18.
+
+Ambiente de desenvolvimento:
+
+- Servidor: `127.0.0.1`.
+- Porta: `5433`.
+- Banco: `app_treinos`.
+- Usuário exclusivo: `app_treinos`.
+
+O banco e o usuário foram criados e o acesso foi validado.
+
+Ainda não foram implementados:
+
+- Projeto de infraestrutura de persistência.
+- Configuração de conexão da aplicação.
+- Mapeamentos de entidades.
+- Migrações.
+- Repositórios.
+- Estratégias de transação e concorrência.
+
+A aplicação deverá utilizar o usuário exclusivo, nunca a conta administrativa do PostgreSQL.
+
+Credenciais não deverão ser armazenadas no código-fonte ou em arquivos versionados.
+
+## 6. Testes automatizados
+
+Diretório reservado: `tests`.
+
+Os projetos de testes ainda não foram criados.
+
+A estratégia deverá contemplar, conforme a implementação evoluir:
+
+- Testes unitários do domínio.
+- Testes dos casos de uso.
+- Testes de integração da API.
+- Testes de persistência e banco de dados.
+- Testes de segurança e autorização.
+- Testes de integridade e concorrência.
+
+## 7. Infraestrutura
+
+Diretório reservado: `infra`.
+
+A infraestrutura deverá evoluir conforme as necessidades reais de execução, configuração, implantação, monitoramento, backup e recuperação.
+
+Nenhuma implementação de infraestrutura de produção foi realizada.
+
+## 8. Integrações planejadas
+
+### 8.1 GPS e atividades externas
+
+O aplicativo deverá permitir registrar atividades externas, como caminhada, corrida, ciclismo e trilhas.
+
+A arquitetura deverá considerar:
+
+- Captura de localização em segundo plano, quando autorizada.
+- Permissões específicas de Android e iOS.
+- Consumo de bateria.
+- Continuidade do registro com a tela bloqueada.
+- Armazenamento offline.
+- Sincronização posterior.
+- Visualização dos percursos na Web.
+- Proteção e privacidade dos dados de localização.
+
+### 8.2 Smartwatches e dispositivos vestíveis
+
+A arquitetura deverá prever uma camada de integração independente de fabricante.
+
+Plataformas e serviços considerados:
+
+- Apple HealthKit.
+- Android Health Connect.
+- Garmin.
+- Fitbit.
+- Samsung.
+- Huawei e Xiaomi, conforme APIs e compatibilidade disponíveis.
+
+A integração deverá contemplar:
+
+- Consentimento e permissões por usuário.
+- Identificação da origem dos dados.
+- Registro de datas e horários das medições.
+- Prevenção de duplicidades.
+- Distinção entre medições e estimativas.
+- Sincronização e revogação de acesso.
+
+A ausência de dispositivo vestível não poderá impedir a utilização normal do aplicativo.
+
+Essas integrações estão planejadas e ainda não foram implementadas.
+
+## 9. Segurança e integridade
+
+A evolução da arquitetura deverá contemplar:
+
+- Acesso individual e controle de permissões.
+- Isolamento dos dados de cada usuário.
+- Proteção de informações pessoais.
+- Rastreabilidade de operações relevantes.
+- Histórico de alterações.
+- Validações no backend.
+- Proteção contra acesso indevido.
+- Estratégias de backup e recuperação.
+
+Os mecanismos específicos serão definidos e implementados nas etapas correspondentes, sem considerar funcionalidades planejadas como já concluídas.
+
+## 10. Estado atual
 
 Projetos existentes:
+
 - `TreinosApp.Domain`.
 - `TreinosApp.Application`.
+- `TreinosApp.Api`.
 
-Dependência configurada:
+Dependências configuradas:
+
 - Application → Domain.
+- API → Application.
 
-A solução foi compilada com sucesso.
+A solução foi compilada com sucesso e a execução inicial da API foi validada por meio do documento OpenAPI.
 
-Esta documentação diferencia a estrutura já criada das responsabilidades e funcionalidades ainda planejadas. A existência dos projetos não significa que suas funcionalidades estejam implementadas.
+A existência dos projetos e das estruturas iniciais não significa que as funcionalidades de negócio, persistência, autenticação, testes ou integrações estejam implementadas.
