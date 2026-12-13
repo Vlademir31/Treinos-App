@@ -54,3 +54,16 @@ Ainda não foram implementados:
 ## 6. Próxima etapa
 
 Definir e criar a estrutura do projeto de aplicação (TreinosApp.Application), respeitando a independência do domínio e registrando suas dependências de forma controlada.
+
+## 7. Versionamento e GitHub
+
+- [x] Git inicializado.
+- [x] Branch principal main criada.
+- [x] Arquivo .gitignore configurado.
+- [x] Primeiro commit criado: 3450c85.
+- [x] Repositório remoto origin configurado.
+- [x] Branch main publicada no GitHub.
+- [x] Rastreamento origin/main configurado.
+
+Repositório:
+https://github.com/Vlademir31/Treinos-App

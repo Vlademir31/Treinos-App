@@ -38,3 +38,8 @@ Consulte `docs/PROGRESSO.md` para acompanhar o desenvolvimento.
 - Usuário: app_treinos
 
 As credenciais devem permanecer fora do código-fonte e dos arquivos versionados.
+
+## Repositório
+
+Código-fonte e histórico:
+https://github.com/Vlademir31/Treinos-App
