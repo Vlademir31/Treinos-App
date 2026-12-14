@@ -244,7 +244,21 @@ Preços, limites, períodos de teste, descontos, distribuição definitiva de fu
 
 Esta etapa documenta decisões e diretrizes. Nenhum sistema de cobrança, assinatura ou controle comercial foi implementado.
 
-## 13. Próxima etapa — modelagem conceitual do domínio
+## 13. Consolidação do compartilhamento integrado
+
+- [x] Definição do compartilhamento voluntário de conteúdos em redes sociais e serviços externos.
+- [x] Inclusão de pontos de compartilhamento em diferentes áreas funcionais.
+- [x] Definição de um mecanismo centralizado e extensível de compartilhamento.
+- [x] Diretriz de utilização dos mecanismos oficiais disponíveis em cada plataforma.
+- [x] Definição de que o usuário revisa e confirma o conteúdo antes do compartilhamento.
+- [x] Definição de que credenciais, publicações externas e histórico social não serão armazenados.
+- [x] Definição dos limites de integração impostos pelos serviços externos.
+- [x] Registro da decisão DEC-024 em `docs/DECISOES.md`.
+- [x] Registro das diretrizes correspondentes em `docs/ARQUITETURA.md`.
+
+Esta etapa documenta decisões e planejamento. As integrações e os mecanismos de compartilhamento ainda não foram implementados.
+
+## 14. Próxima etapa — modelagem conceitual do domínio
 
 Detalhar o modelo funcional do domínio antes de criar entidades, tabelas ou migrações.
 

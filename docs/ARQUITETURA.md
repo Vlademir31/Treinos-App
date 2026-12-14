@@ -554,3 +554,60 @@ Os dados deverão continuar sujeitos às regras de privacidade, finalidade, rete
 Segurança, privacidade, acessibilidade e proteção de dados pessoais constituem requisitos transversais da plataforma, não benefícios comerciais exclusivos de planos pagos.
 
 As definições desta seção representam diretrizes arquiteturais aprovadas. Não significam que planos, cobranças, assinaturas ou integrações financeiras estejam implementados.
+
+## 20. Compartilhamento integrado com redes sociais
+
+A plataforma deverá oferecer uma experiência integrada de compartilhamento, permitindo iniciar a distribuição voluntária de conteúdos sem exigir que o usuário procure manualmente o aplicativo ou serviço de destino.
+
+### 20.1. Pontos de compartilhamento
+
+O recurso poderá ser disponibilizado em diferentes áreas funcionais:
+
+- Perfil e informações pessoais selecionadas.
+- Conquistas e metas alcançadas.
+- Evolução e resultados escolhidos pelo usuário.
+- Histórico e conclusão de treinos.
+- Frases e mensagens motivacionais.
+- Fotos e vídeos selecionados pelo usuário.
+
+A disponibilidade de cada conteúdo deverá respeitar sua finalidade, origem, autorização e natureza dos dados. Informações sensíveis ou registros de terceiros não deverão ser compartilhados automaticamente.
+
+### 20.2. Serviço centralizado de compartilhamento
+
+A arquitetura deverá possuir um mecanismo centralizado para preparar e encaminhar conteúdos aos destinos compatíveis.
+
+Esse mecanismo deverá considerar:
+
+- Tipo e formato do conteúdo.
+- Destino escolhido.
+- Capacidades do sistema operacional.
+- Recursos oficiais disponibilizados pelo serviço externo.
+- Links universais e mecanismos nativos de compartilhamento.
+- Mensagens e textos personalizados.
+- Confirmação explícita do usuário.
+
+Os destinos deverão ser extensíveis, evitando dependência rígida de uma única rede social.
+
+### 20.3. Privacidade e armazenamento
+
+A plataforma não deverá armazenar credenciais, senhas, tokens de autenticação de redes sociais, publicações externas ou histórico de atividades sociais.
+
+O recurso não deverá exigir conexão de contas externas para o compartilhamento básico.
+
+Os conteúdos de origem continuarão sujeitos às regras de acesso e privacidade de suas respectivas áreas. A existência de um botão de compartilhamento não deverá ampliar permissões sobre dados pessoais, informações de saúde ou conteúdos pertencentes a terceiros.
+
+### 20.4. Limites das integrações externas
+
+O compartilhamento deverá utilizar interfaces oficiais e respeitar as políticas e limitações de cada destino.
+
+Alguns serviços poderão exigir a abertura de seus próprios aplicativos ou páginas para concluir a publicação. A experiência deverá informar e respeitar esse comportamento, sem prometer publicação totalmente interna quando o destino não oferecer esse recurso.
+
+O Upgrade Fit deverá permitir que o usuário revise o conteúdo e confirme a ação antes de encaminhá-lo.
+
+### 20.5. Compatibilidade multiplataforma
+
+O mecanismo deverá considerar Web, Android e iOS, utilizando os recursos apropriados de cada ambiente.
+
+A implementação deverá preservar acessibilidade, segurança e consistência da experiência, mesmo quando determinados destinos ou formatos não forem compatíveis.
+
+Esta seção representa uma diretriz funcional e arquitetural aprovada. Não significa que as integrações ou o compartilhamento estejam implementados.

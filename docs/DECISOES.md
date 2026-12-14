@@ -286,3 +286,27 @@ O encerramento de uma assinatura ou de um vínculo profissional ou organizaciona
 Segurança, privacidade, proteção de dados pessoais, acessibilidade e requisitos essenciais de proteção dos usuários deverão ser aplicados transversalmente, sem depender da modalidade comercial contratada.
 
 Preços, períodos de teste, descontos, limites quantitativos e a distribuição definitiva de funcionalidades entre os planos permanecerão pendentes de estudo de custos e viabilidade comercial.
+
+## DEC-024 — Compartilhamento integrado com redes sociais
+
+Status: Aprovada.
+
+A plataforma deverá oferecer recursos integrados para facilitar o compartilhamento voluntário de conteúdos em redes sociais e serviços de comunicação externos.
+
+O compartilhamento poderá ser iniciado a partir de diferentes áreas da plataforma, incluindo perfil, conquistas, metas, evolução, histórico e conclusão de treinos, além de frases, fotos e vídeos selecionados pelo usuário.
+
+A experiência deverá permitir selecionar o conteúdo, escolher um destino compatível e, quando disponível, personalizar a mensagem antes de prosseguir.
+
+A solução deverá priorizar mecanismos oficiais de compartilhamento do sistema operacional, links universais e recursos disponibilizados pelas próprias plataformas de destino.
+
+A compatibilidade de formatos e ações deverá respeitar as capacidades, limitações, políticas e permissões de cada serviço externo. A publicação final dependerá da confirmação do usuário e dos mecanismos oferecidos pelo destino.
+
+O Upgrade Fit não deverá armazenar credenciais, senhas, tokens de autenticação de redes sociais, publicações externas ou histórico de atividades sociais do usuário.
+
+O compartilhamento não deverá transformar a plataforma em uma rede social própria nem exigir que o usuário conecte suas contas externas.
+
+A arquitetura deverá permitir adicionar ou substituir destinos de compartilhamento sem reconstruir o recurso central.
+
+A utilização deverá respeitar privacidade, consentimento, acessibilidade e proteção dos dados pessoais. O usuário deverá controlar o conteúdo que deseja compartilhar.
+
+A integração deverá funcionar de forma compatível com as plataformas Web, Android e iOS, respeitando as diferenças técnicas de cada ambiente.
