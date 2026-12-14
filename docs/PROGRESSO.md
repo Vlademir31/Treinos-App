@@ -142,7 +142,7 @@ A cobertura de persistência e segurança também deverá evoluir junto com a im
 
 A documentação deverá diferenciar funcionalidades implementadas, estruturas existentes e requisitos planejados.
 
-A documentação da etapa de testes foi revisada e está aguardando validação final e publicação.
+A documentação da etapa de testes foi revisada, validada e publicada no GitHub.
 
 ## 7. Escopo funcional planejado
 
@@ -197,12 +197,52 @@ Repositório:
 
 https://github.com/Vlademir31/Treinos-App
 
-A estrutura de testes automatizados foi revisada e validada, aguardando commit e publicação.
+A estrutura de testes automatizados foi revisada, validada e publicada no GitHub.
 
-## 10. Próxima etapa de desenvolvimento
+## 10. Situação da documentação e publicação
 
-Concluir a publicação da estrutura de testes automatizados e sua documentação.
+- [x] Estrutura inicial do backend publicada no GitHub.
+- [x] Estrutura de testes automatizados publicada no GitHub.
+- [x] Decisões funcionais DEC-001 a DEC-022 documentadas.
+- [x] Diretrizes arquiteturais atualizadas.
+- [x] Progresso da consolidação funcional registrado.
 
-Após fechar essa etapa, planejar as entidades, responsabilidades e regras fundamentais do domínio antes de iniciar sua implementação.
+## 11. Consolidação funcional e arquitetural
 
-A modelagem deverá respeitar o escopo funcional aprovado, manter a integridade dos dados e evitar antecipar decisões de persistência ou funcionalidades que ainda não foram analisadas.
+- [x] Organização funcional do domínio em onze áreas conceituais.
+- [x] Definição da plataforma para academias, profissionais independentes e usuários individuais.
+- [x] Definição de contas individuais e vínculos por contexto.
+- [x] Definição de isolamento de dados e permissões por vínculo.
+- [x] Inclusão da área profissional para instrutores PJ independentes.
+- [x] Planejamento de gestão de alunos, treinos e atendimentos por instrutores.
+- [x] Inclusão de agendamentos para academias e profissionais independentes.
+- [x] Definição de acompanhamento por instrutores e nutricionistas.
+- [x] Definição de avaliações e feedbacks por sessão e exercício.
+- [x] Planejamento de adaptações individuais dos exercícios.
+- [x] Inclusão de acessibilidade como requisito transversal.
+- [x] Planejamento de demonstrações animadas em loop e variações acessíveis.
+- [x] Definição de parâmetros flexíveis de execução e temporizadores.
+- [x] Definição de requisitos de proteção de dados pessoais e de saúde.
+- [x] Decisões DEC-008 a DEC-022 registradas em `docs/DECISOES.md`.
+- [x] Diretrizes arquiteturais correspondentes registradas em `docs/ARQUITETURA.md`.
+
+As decisões e diretrizes acima representam escopo aprovado e planejamento. Não significam que as funcionalidades estejam implementadas.
+
+## 12. Próxima etapa
+
+Detalhar o modelo funcional do domínio antes de criar entidades, tabelas ou migrações.
+
+A etapa deverá identificar, progressivamente:
+
+- Responsabilidades das onze áreas funcionais.
+- Conceitos fundamentais e seus relacionamentos.
+- Identidade individual, organizações, profissionais e vínculos.
+- Papéis, permissões e limites de acesso.
+- Regras de negócio e invariantes.
+- Ciclos de vida dos treinos, execuções, avaliações e agendamentos.
+- Preservação dos históricos e origem dos registros.
+- Requisitos de acessibilidade, privacidade e segurança.
+
+A modelagem deverá aproveitar as decisões já consolidadas, sem reabri-las desnecessariamente. Alterações somente serão propostas quando necessárias para cobrir o escopo aprovado ou resolver uma lacuna identificada.
+
+Nenhuma entidade, migração ou funcionalidade será considerada implementada nesta etapa.

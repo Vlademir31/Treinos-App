@@ -54,3 +54,206 @@ O TreinosApp será desenvolvido de forma independente do projeto EsteticaAutomot
 Status: Aprovada.
 
 Senhas e credenciais não deverão ser armazenadas diretamente no código-fonte ou em arquivos versionados.
+
+## DEC-008 — Plataforma multiempresa e individual
+
+Status: Aprovada.
+
+O TreinosApp será uma plataforma SaaS que atenderá academias, profissionais independentes e pessoas que utilizam a aplicação individualmente.
+
+A plataforma terá uma única base de aplicação para Web, Android e iOS, sem separar academias e usuários individuais em aplicativos distintos.
+
+## DEC-009 — Conta individual por pessoa
+
+Status: Aprovada.
+
+Cada pessoa deverá possuir sua própria conta, com credenciais individuais de acesso.
+
+Não haverá acesso aos recursos privados sem autenticação.
+
+Uma mesma pessoa poderá atuar como aluno, instrutor, nutricionista ou administrador, conforme seus vínculos e permissões.
+
+Não serão utilizadas contas compartilhadas entre alunos, profissionais ou organizações.
+
+## DEC-010 — Organizações, vínculos e permissões
+
+Status: Aprovada.
+
+Academias e demais organizações terão seus próprios ambientes administrativos.
+
+Os vínculos entre alunos, profissionais e organizações determinarão os acessos permitidos.
+
+Uma pessoa poderá possuir vínculos com mais de uma organização ou profissional, sem duplicação de sua conta pessoal.
+
+Os profissionais não terão acesso automático a informações de outras áreas de atuação.
+
+Administradores terão permissões delimitadas pelo contexto de sua organização, sem acesso indiscriminado aos dados pessoais dos participantes.
+
+## DEC-011 — Propriedade e continuidade dos dados pessoais
+
+Status: Aprovada.
+
+Os dados pessoais e o histórico individual de cada aluno deverão permanecer associados à sua própria conta.
+
+O encerramento de vínculo com academia ou profissional não eliminará automaticamente o histórico pessoal do aluno.
+
+A troca de instrutor ou nutricionista não apagará registros anteriores.
+
+O encerramento de vínculos deverá revogar os acessos operacionais correspondentes, respeitando obrigações legais de retenção e proteção dos dados.
+
+## DEC-012 — Gestão de academias
+
+Status: Aprovada.
+
+Academias poderão cadastrar e administrar seus alunos, instrutores, serviços e atividades.
+
+Cada aluno terá conta individual e acesso restrito às próprias informações.
+
+Instrutores e demais profissionais atuarão conforme os vínculos e as permissões concedidas pela organização.
+
+## DEC-013 — Instrutores independentes pessoa jurídica
+
+Status: Aprovada.
+
+O TreinosApp terá uma área profissional para instrutores PJ que trabalham de forma independente.
+
+O instrutor independente poderá:
+
+- Administrar seu cadastro profissional e seus alunos.
+- Convidar e vincular alunos que possuam contas individuais.
+- Elaborar, atribuir e atualizar planos de treino.
+- Acompanhar execuções, avaliações e evolução.
+- Registrar feedbacks por sessão e por exercício.
+- Configurar disponibilidade e horários de atendimento.
+- Administrar agendamentos, confirmações, cancelamentos e reagendamentos.
+- Consultar o histórico dos atendimentos e dos acompanhamentos.
+
+O instrutor terá acesso somente aos alunos vinculados e às informações autorizadas para sua atuação.
+
+## DEC-014 — Acompanhamento profissional e nutricional
+
+Status: Aprovada.
+
+A plataforma permitirá acompanhamento por instrutores e nutricionistas, tanto vinculados a academias quanto independentes.
+
+Cada profissional terá recursos e permissões próprios de sua área.
+
+O acesso às informações dos alunos dependerá dos vínculos, das autorizações e da finalidade do acompanhamento.
+
+O acompanhamento nutricional poderá ser oferecido por academias ou contratado individualmente pelo usuário.
+
+## DEC-015 — Agendamentos profissionais
+
+Status: Aprovada.
+
+A plataforma terá uma estrutura de agendamento compartilhada entre academias e profissionais independentes.
+
+Deverá contemplar avaliações iniciais, aulas individuais, atividades em grupo quando aplicável, sessões de acompanhamento e reavaliações.
+
+Os agendamentos deverão considerar disponibilidade profissional, horários, conflitos, confirmação, cancelamento, reagendamento e histórico.
+
+As regras específicas poderão variar conforme a organização ou o profissional, sem duplicar desnecessariamente a estrutura de agendamento.
+
+## DEC-016 — Planejamento e atribuição de treinos
+
+Status: Aprovada.
+
+Os instrutores poderão avaliar as condições e os objetivos dos alunos, elaborar planos de treino e atribuir exercícios conforme a necessidade individual.
+
+Alunos vinculados a academias terão treinos previamente preparados e atribuídos pelos instrutores responsáveis.
+
+O planejamento poderá ser atualizado sem apagar o histórico dos treinos anteriores.
+
+O sistema deverá contemplar diferentes modalidades, exercícios com e sem equipamentos e parâmetros de execução adequados a cada exercício.
+
+## DEC-017 — Avaliações e feedbacks por sessão
+
+Status: Aprovada.
+
+O instrutor poderá registrar avaliações por sessão e por exercício, incluindo postura, posicionamento, execução, condicionamento, dificuldades e pontos de melhoria.
+
+O aluno poderá consultar os feedbacks e registrar sua própria execução, cargas, repetições, esforço, dificuldade e como se sentiu.
+
+As informações deverão identificar sua origem: observação profissional, relato do aluno ou dado importado de dispositivo.
+
+As avaliações registradas deverão preservar o histórico, sem sobrescrever registros anteriores.
+
+## DEC-018 — Adequação dos exercícios e adaptações individuais
+
+Status: Aprovada.
+
+Antes da atribuição e execução de exercícios, deverão ser consideradas as condições, limitações, desconfortos e orientações profissionais informadas pelo aluno.
+
+O sistema poderá sinalizar possíveis incompatibilidades para avaliação do profissional.
+
+Caberá ao profissional decidir pela liberação, adaptação, substituição ou impedimento temporário do exercício, registrando sua decisão.
+
+O sistema não deverá diagnosticar condições de saúde nem liberar automaticamente exercícios com base em regras genéricas.
+
+O aluno poderá informar desconforto ou dor durante a execução, permitindo avaliação e eventual adaptação do treino.
+
+## DEC-019 — Acessibilidade e inclusão
+
+Status: Aprovada.
+
+A acessibilidade será um princípio transversal da plataforma, contemplando pessoas com deficiência, pessoas autistas e pessoas com outras necessidades específicas.
+
+Os recursos deverão ser personalizáveis conforme as necessidades e preferências individuais, sem presumir que pessoas com a mesma condição tenham capacidades ou necessidades iguais.
+
+A plataforma deverá considerar:
+
+- Acessibilidade visual, incluindo contraste, tamanho de texto e leitores de tela.
+- Acessibilidade auditiva, com instruções escritas, legendas e alertas visuais.
+- Acessibilidade motora, com navegação simplificada e áreas de toque adequadas.
+- Acessibilidade cognitiva, com linguagem simples, instruções curtas e sequências previsíveis.
+- Acessibilidade sensorial, com controle de sons, animações, vibrações e estímulos.
+
+Deverá permitir preferências de comunicação, antecipação da rotina, pausas e redução de estímulos quando necessário.
+
+## DEC-020 — Treinos adaptados e demonstrações acessíveis
+
+Status: Aprovada.
+
+Os exercícios poderão receber adaptações individualizadas conforme as necessidades, capacidades e orientações profissionais.
+
+As adaptações poderão envolver posição, amplitude de movimento, apoios, equipamentos alternativos, intensidade, duração, pausas, progressão e instruções.
+
+Cada exercício poderá possuir demonstrações animadas em loop, com movimentos e posturas adequados à execução proposta.
+
+As demonstrações deverão contemplar, quando aplicável:
+
+- Execução sentado ou em pé.
+- Movimentos com amplitude adaptada.
+- Uso de apoios e equipamentos alternativos.
+- Sequência visual de início, execução e término.
+- Destaque de postura, posicionamento e respiração.
+- Controle de velocidade, reprodução e pausa.
+- Recursos visuais e textuais complementares.
+
+O profissional poderá selecionar ou associar demonstrações adequadas ao exercício prescrito.
+
+As animações deverão ser leves, funcionar bem em telas pequenas e respeitar as preferências de acessibilidade.
+
+## DEC-021 — Parâmetros de execução e temporizadores
+
+Status: Aprovada.
+
+O registro de execução deverá se adaptar à natureza de cada exercício.
+
+Poderá incluir séries, repetições, carga, tempo, distância, resistência e cadência.
+
+Exercícios por tempo e intervalos poderão utilizar cronômetros com iniciar, pausar, continuar e reiniciar, contagem crescente ou decrescente e alertas visuais ou sonoros opcionais.
+
+O sistema deverá distinguir claramente o que foi planejado, executado e avaliado.
+
+Quando tecnicamente possível, os temporizadores deverão continuar ou recuperar seu andamento após bloqueio de tela ou interrupção do aplicativo.
+
+## DEC-022 — Proteção de dados pessoais e de saúde
+
+Status: Aprovada.
+
+Informações de saúde, deficiência, limitações e necessidades específicas serão tratadas como dados sensíveis.
+
+O acesso deverá ser restrito à finalidade profissional autorizada, respeitando consentimento, permissões, segurança e requisitos da LGPD.
+
+O sistema deverá preservar a origem, a autorização e a rastreabilidade dos acessos e registros pertinentes.

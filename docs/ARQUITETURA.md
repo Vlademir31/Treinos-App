@@ -332,3 +332,165 @@ Dependências configuradas:
 A solução foi compilada com sucesso e a execução inicial da API foi validada por meio do documento OpenAPI.
 
 A existência dos projetos e das estruturas iniciais não significa que as funcionalidades de negócio, persistência, autenticação, testes ou integrações estejam implementadas.
+
+## 11. Modelo de plataforma e contextos de atuação
+
+O TreinosApp atenderá três contextos de utilização:
+
+- Organizações, como academias.
+- Profissionais independentes, incluindo instrutores PJ e nutricionistas.
+- Pessoas que utilizam a plataforma individualmente.
+
+A solução deverá manter uma única plataforma e uma única identidade de pessoa, permitindo diferentes vínculos e papéis conforme o contexto de atuação.
+
+A arquitetura deverá separar:
+
+- Identidade e autenticação da pessoa.
+- Organizações e seus ambientes administrativos.
+- Vínculos entre pessoas, profissionais e organizações.
+- Papéis e permissões concedidos em cada contexto.
+- Dados pessoais e históricos individuais.
+- Dados operacionais próprios de cada organização ou profissional.
+
+Uma pessoa poderá possuir vários vínculos sem precisar de contas duplicadas.
+
+O isolamento deverá impedir que uma organização ou profissional acesse dados de outros contextos sem autorização válida.
+
+A estratégia técnica de isolamento e autorização será detalhada antes de sua implementação.
+
+## 12. Organização funcional do domínio
+
+O domínio será organizado conceitualmente nas seguintes áreas funcionais:
+
+1. Participantes.
+2. Treinamento.
+3. Execução de treinos.
+4. Atividades externas.
+5. Biblioteca de exercícios.
+6. Alimentação.
+7. Acompanhamento profissional.
+8. Cuidados pessoais.
+9. Evolução física.
+10. Dispositivos e integrações.
+11. Administração e acesso.
+
+Essas áreas representam responsabilidades funcionais dentro de um único domínio da aplicação.
+
+Não implicam criação antecipada de microsserviços ou divisão física da solução.
+
+As entidades, os relacionamentos, as regras e os limites de responsabilidade deverão ser detalhados antes da implementação.
+
+## 13. Organizações e profissionais independentes
+
+A arquitetura deverá permitir que academias e profissionais independentes administrem seus próprios contextos de atuação.
+
+O instrutor PJ independente deverá possuir recursos para:
+
+- Administrar seus alunos vinculados.
+- Elaborar e atribuir planos de treino.
+- Acompanhar execuções e avaliações.
+- Registrar feedbacks.
+- Organizar disponibilidade e agendamentos.
+- Consultar o histórico dos atendimentos.
+
+O instrutor vinculado a uma academia utilizará os mesmos conceitos funcionais, respeitando as permissões de sua organização.
+
+A estrutura deverá evitar duplicação de funcionalidades entre profissionais independentes e profissionais vinculados a academias.
+
+## 14. Agendamentos e acompanhamento
+
+A arquitetura deverá prever uma capacidade de agendamento compartilhada entre academias e profissionais independentes.
+
+Os agendamentos poderão representar avaliações, aulas, sessões de acompanhamento e reavaliações.
+
+Deverão ser considerados:
+
+- Responsável pelo atendimento.
+- Participante atendido.
+- Contexto organizacional ou profissional.
+- Data, horário e duração.
+- Disponibilidade.
+- Situação do agendamento.
+- Confirmações, cancelamentos e reagendamentos.
+- Histórico das alterações.
+
+As regras de disponibilidade e conflito de horários deverão ser validadas no backend.
+
+O acompanhamento deverá manter separados o planejamento do treino, sua execução pelo aluno e a avaliação profissional.
+
+Registros históricos de execução e avaliação deverão ser preservados.
+
+## 15. Acessibilidade e adaptações individuais
+
+A acessibilidade será requisito transversal do frontend, backend e domínio, não um módulo isolado.
+
+A arquitetura deverá permitir preferências individuais de acessibilidade, incluindo:
+
+- Apresentação visual, contraste e tamanho de texto.
+- Compatibilidade com leitores de tela.
+- Instruções escritas e recursos de leitura assistida.
+- Controle de sons, vibrações e estímulos visuais.
+- Navegação simplificada e áreas de interação adequadas.
+- Sequências previsíveis e instruções objetivas.
+- Configurações de pausas e apresentação de informações.
+
+O planejamento de exercícios deverá permitir adaptações individualizadas de posição, amplitude, apoio, equipamento, intensidade, duração, pausas e instruções.
+
+As adaptações deverão ser registradas sem eliminar o planejamento original ou o histórico de execução.
+
+A interface deverá permitir que cada pessoa utilize os recursos de que necessita, sem criar aplicativos separados por condição ou deficiência.
+
+## 16. Biblioteca de exercícios e demonstrações animadas
+
+A biblioteca deverá organizar exercícios, orientações, equipamentos, parâmetros de execução e demonstrações.
+
+As demonstrações poderão utilizar animações em loop, leves e adequadas a dispositivos móveis.
+
+A arquitetura deverá permitir associar diferentes demonstrações a um exercício, conforme a execução e as adaptações prescritas.
+
+Deverão ser considerados:
+
+- Movimento completo e postura.
+- Posicionamento inicial e final.
+- Amplitude e controle do movimento.
+- Respiração e orientações relevantes.
+- Variações adaptadas.
+- Reprodução, pausa e velocidade.
+- Descrições textuais acessíveis.
+
+A tecnologia e o formato de armazenamento e distribuição das animações serão definidos em etapa própria, considerando desempenho, acessibilidade e manutenção da biblioteca.
+
+## 17. Privacidade, autorização e rastreabilidade
+
+A arquitetura deverá proteger os dados pessoais e sensíveis, incluindo informações de saúde, deficiência e necessidades de acessibilidade.
+
+O acesso deverá considerar:
+
+- Identidade autenticada.
+- Contexto de atuação.
+- Vínculo vigente.
+- Permissão específica.
+- Finalidade do acesso.
+- Autorização do participante, quando aplicável.
+
+Deverão existir mecanismos de rastreabilidade para operações relevantes, preservando a origem dos registros e os históricos necessários.
+
+A implementação deverá observar a LGPD e os princípios de minimização de dados, controle de acesso e proteção desde a concepção.
+
+## 18. Evolução da implementação
+
+As definições desta documentação representam requisitos e diretrizes arquiteturais aprovados.
+
+Sua existência não significa que as funcionalidades estejam implementadas.
+
+Antes de iniciar a implementação do domínio, deverão ser detalhados:
+
+- Responsabilidades e limites das áreas funcionais.
+- Conceitos e entidades do negócio.
+- Relacionamentos e regras de integridade.
+- Vínculos entre pessoas, organizações e profissionais.
+- Regras de autorização e isolamento.
+- Ciclos de vida dos agendamentos e acompanhamentos.
+- Regras de preservação dos históricos.
+
+A implementação deverá ocorrer progressivamente, com testes e documentação atualizada em cada etapa.
