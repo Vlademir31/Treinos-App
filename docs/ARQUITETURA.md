@@ -174,20 +174,81 @@ A aplicação deverá utilizar o usuário exclusivo, nunca a conta administrativ
 
 Credenciais não deverão ser armazenadas no código-fonte ou em arquivos versionados.
 
+
 ## 6. Testes automatizados
 
-Diretório reservado: `tests`.
+Diretório: `tests`.
 
-Os projetos de testes ainda não foram criados.
+A solução possui três projetos de testes automatizados, organizados de acordo com as camadas do backend:
 
-A estratégia deverá contemplar, conforme a implementação evoluir:
+```text
+tests/
+├── TreinosApp.Domain.Tests/
+├── TreinosApp.Application.Tests/
+└── TreinosApp.Api.Tests/
+```
 
-- Testes unitários do domínio.
-- Testes dos casos de uso.
-- Testes de integração da API.
-- Testes de persistência e banco de dados.
-- Testes de segurança e autorização.
-- Testes de integridade e concorrência.
+### 6.1 Framework e dependências
+
+Framework de testes:
+
+- xUnit.
+
+Testes de integração da API:
+
+- Microsoft.AspNetCore.Mvc.Testing.
+- WebApplicationFactory.
+
+### 6.2 Referências dos projetos
+
+- `TreinosApp.Domain.Tests` → `TreinosApp.Domain`.
+- `TreinosApp.Application.Tests` → `TreinosApp.Application`.
+- `TreinosApp.Api.Tests` → `TreinosApp.Api`.
+
+As referências respeitam a separação das camadas de produção.
+
+### 6.3 Testes implementados
+
+O projeto `TreinosApp.Api.Tests` possui um teste de integração que verifica:
+
+- Resposta HTTP 200 para `/openapi/v1.json`.
+- Tipo de conteúdo JSON.
+- Versão OpenAPI 3.1.1.
+- Título esperado do documento.
+- Existência da seção `paths`.
+
+A fábrica `TreinosAppApiFactory` configura o ambiente de testes como `Development`.
+
+Os projetos `TreinosApp.Domain.Tests` e `TreinosApp.Application.Tests` estão estruturados e referenciam corretamente suas respectivas camadas, mas ainda não possuem testes implementados.
+
+### 6.4 Execução e validação
+
+Comando para executar a suíte completa:
+
+```powershell
+dotnet test "TreinosApp.slnx" --no-restore
+```
+
+Última validação:
+
+- 1 teste executado.
+- 1 aprovado.
+- 0 falhas.
+- Compilação da solução concluída com sucesso.
+
+### 6.5 Testes futuros
+
+Conforme a implementação evoluir, a cobertura deverá contemplar:
+
+- Regras e invariantes do domínio.
+- Casos de uso e validações da aplicação.
+- Contratos e comportamentos HTTP.
+- Persistência e integração com PostgreSQL.
+- Segurança e autorização.
+- Integridade, transações e concorrência.
+
+Os testes de persistência serão estruturados quando a camada de infraestrutura e o acesso ao banco forem implementados.
+
 
 ## 7. Infraestrutura
 

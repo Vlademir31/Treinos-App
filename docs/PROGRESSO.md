@@ -1,7 +1,6 @@
 ﻿# Progresso do TreinosApp
 
-Última atualização: 13/12/2026.
-
+Última atualização: 14/12/2026.
 ## 1. Ambiente de desenvolvimento
 
 - [x] Node.js instalado.
@@ -100,16 +99,52 @@ Validação realizada:
 
 A API está criada e executável, mas ainda não possui endpoints funcionais de negócio.
 
-## 5. Documentação
+## 5. Testes automatizados
 
-- [x] `README.md` atualizado.
-- [x] `docs/ARQUITETURA.md` atualizado.
+- [x] Diretório `tests` criado.
+- [x] Projeto `TreinosApp.Domain.Tests` criado.
+- [x] Projeto `TreinosApp.Application.Tests` criado.
+- [x] Projeto `TreinosApp.Api.Tests` criado.
+- [x] Projetos adicionados à solução.
+- [x] Framework xUnit configurado.
+- [x] Microsoft.AspNetCore.Mvc.Testing adicionado ao projeto de testes da API.
+- [x] Fábrica de testes `TreinosAppApiFactory` criada com WebApplicationFactory.
+- [x] Teste de integração do documento OpenAPI implementado.
+- [x] Execução da suíte de testes da solução validada.
+
+### Resultado da última execução
+
+Comando:
+
+```powershell
+dotnet test "TreinosApp.slnx" --no-restore
+```
+
+Resultado:
+
+- 1 teste executado.
+- 1 aprovado.
+- 0 falhas.
+- Compilação concluída com sucesso.
+
+O teste implementado verifica o documento OpenAPI da API por meio de uma execução HTTP de integração.
+
+Os projetos Domain.Tests e Application.Tests estão estruturados, mas ainda não possuem testes implementados. A cobertura das regras de domínio e dos casos de uso será construída conforme essas funcionalidades forem desenvolvidas.
+
+A cobertura de persistência e segurança também deverá evoluir junto com a implementação dessas funcionalidades.
+
+## 6. Documentação
+
+- [x] `README.md` criado e atualizado.
+- [x] `docs/ARQUITETURA.md` criado e atualizado.
 - [x] `docs/DECISOES.md` criado.
-- [x] `docs/PROGRESSO.md` atualizado.
+- [x] `docs/PROGRESSO.md` criado e atualizado.
 
-A documentação diferencia funcionalidades implementadas, estruturas existentes e requisitos planejados.
+A documentação deverá diferenciar funcionalidades implementadas, estruturas existentes e requisitos planejados.
 
-## 6. Escopo funcional planejado
+A documentação da etapa de testes foi revisada e está aguardando validação final e publicação.
+
+## 7. Escopo funcional planejado
 
 O aplicativo deverá contemplar:
 
@@ -124,7 +159,7 @@ O aplicativo deverá contemplar:
 
 Os itens desta seção representam requisitos definidos para o projeto, não funcionalidades já implementadas.
 
-## 7. Funcionalidades técnicas pendentes
+## 8. Funcionalidades técnicas pendentes
 
 - [ ] Entidades e regras de domínio.
 - [ ] Casos de uso da Application.
@@ -135,14 +170,17 @@ Os itens desta seção representam requisitos definidos para o projeto, não fun
 - [ ] Endpoints funcionais da API.
 - [ ] Autenticação e autorização.
 - [ ] Estratégia de isolamento dos dados dos usuários.
-- [ ] Testes automatizados.
+- [ ] Testes efetivos das regras de domínio.
+- [ ] Testes dos casos de uso da Application.
+- [ ] Testes de persistência e integração com PostgreSQL.
+- [ ] Testes de segurança e autorização.
 - [ ] Frontend compartilhado.
 - [ ] Aplicativo Android.
 - [ ] Aplicativo iOS.
 - [ ] Aplicação Web.
 - [ ] Integrações GPS e dispositivos vestíveis.
 
-## 8. Git e GitHub
+## 9. Git e GitHub
 
 - [x] Git inicializado.
 - [x] Branch principal `main` criada.
@@ -151,18 +189,20 @@ Os itens desta seção representam requisitos definidos para o projeto, não fun
 - [x] Repositório remoto `origin` configurado.
 - [x] Branch `main` publicada no GitHub.
 - [x] Rastreamento de `origin/main` configurado.
-- [x] Documentação da publicação registrada no commit `375239b`.
+- [x] Documentação da publicação inicial registrada no commit `375239b`.
+- [x] Estrutura inicial da camada Application publicada.
+- [x] Estrutura inicial da API publicada.
 
 Repositório:
 
 https://github.com/Vlademir31/Treinos-App
 
-A estrutura da API e a atualização documental desta etapa ainda precisam passar pela revisão final, commit e publicação no GitHub.
+A estrutura de testes automatizados foi revisada e validada, aguardando commit e publicação.
 
-## 9. Próxima etapa de desenvolvimento
+## 10. Próxima etapa de desenvolvimento
 
-Planejar a estrutura de testes automatizados do backend e preparar sua integração à solução.
+Concluir a publicação da estrutura de testes automatizados e sua documentação.
 
-A etapa deverá estabelecer a base para validar as regras de domínio, os casos de uso e os contratos da aplicação antes da implementação das funcionalidades de negócio.
+Após fechar essa etapa, planejar as entidades, responsabilidades e regras fundamentais do domínio antes de iniciar sua implementação.
 
-Nenhuma entidade ou regra de domínio deverá ser criada sem planejamento e validação de suas responsabilidades.
+A modelagem deverá respeitar o escopo funcional aprovado, manter a integridade dos dados e evitar antecipar decisões de persistência ou funcionalidades que ainda não foram analisadas.

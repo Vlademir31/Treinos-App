@@ -94,6 +94,33 @@ Consulte `docs/ARQUITETURA.md` para conhecer as responsabilidades e dependência
 
 Consulte `docs/PROGRESSO.md` para acompanhar as etapas concluídas e pendentes.
 
+
+### 5.1 Testes automatizados
+
+A solução possui três projetos destinados aos testes automatizados:
+
+- `TreinosApp.Domain.Tests`: reservado aos testes da camada de domínio.
+- `TreinosApp.Application.Tests`: reservado aos testes da camada de aplicação.
+- `TreinosApp.Api.Tests`: testes de integração da API.
+
+Tecnologias utilizadas:
+
+- xUnit.
+- Microsoft.AspNetCore.Mvc.Testing.
+- WebApplicationFactory para testes HTTP de integração.
+
+Atualmente, existe um teste de integração implementado na API, que verifica a disponibilização e a estrutura do documento OpenAPI em ambiente de desenvolvimento.
+
+Os projetos Domain.Tests e Application.Tests estão estruturados, mas ainda não possuem testes implementados.
+
+Para executar todos os testes:
+
+```powershell
+dotnet test "TreinosApp.slnx" --no-restore
+```
+
+Última validação: 1 teste executado, 1 aprovado e nenhuma falha.
+
 ## 6. Banco de dados de desenvolvimento
 
 - Servidor: `127.0.0.1`.

@@ -5,4 +5,9 @@
     <Project Path="src/backend/TreinosApp.Application/TreinosApp.Application.csproj" />
     <Project Path="src/backend/TreinosApp.Domain/TreinosApp.Domain.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TreinosApp.Api.Tests/TreinosApp.Api.Tests.csproj" />
+    <Project Path="tests/TreinosApp.Application.Tests/TreinosApp.Application.Tests.csproj" />
+    <Project Path="tests/TreinosApp.Domain.Tests/TreinosApp.Domain.Tests.csproj" />
+  </Folder>
 </Solution>
