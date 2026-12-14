@@ -228,7 +228,23 @@ A estrutura de testes automatizados foi revisada, validada e publicada no GitHub
 
 As decisões e diretrizes acima representam escopo aprovado e planejamento. Não significam que as funcionalidades estejam implementadas.
 
-## 12. Próxima etapa
+## 12. Consolidação do modelo comercial
+
+- [x] Definição do modelo comercial Freemium.
+- [x] Definição das famílias iniciais Individual Free, Individual Plus, Professional e Academy.
+- [x] Separação conceitual entre conta, papel, vínculo, permissão, plano e assinatura.
+- [x] Definição de direitos de acesso provenientes de diferentes contextos.
+- [x] Diretriz para evitar cobrança duplicada por recursos já disponibilizados por vínculos ou organizações.
+- [x] Definição da preservação da conta e do histórico pessoal após encerramento de assinatura ou vínculo.
+- [x] Definição de segurança, privacidade e acessibilidade como requisitos transversais.
+- [x] Registro da decisão DEC-023 em `docs/DECISOES.md`.
+- [x] Registro das diretrizes comerciais em `docs/ARQUITETURA.md`.
+
+Preços, limites, períodos de teste, descontos, distribuição definitiva de funcionalidades, regras detalhadas de inadimplência e provedor de pagamentos permanecem pendentes.
+
+Esta etapa documenta decisões e diretrizes. Nenhum sistema de cobrança, assinatura ou controle comercial foi implementado.
+
+## 13. Próxima etapa — modelagem conceitual do domínio
 
 Detalhar o modelo funcional do domínio antes de criar entidades, tabelas ou migrações.
 
@@ -242,6 +258,7 @@ A etapa deverá identificar, progressivamente:
 - Ciclos de vida dos treinos, execuções, avaliações e agendamentos.
 - Preservação dos históricos e origem dos registros.
 - Requisitos de acessibilidade, privacidade e segurança.
+- Relação entre planos comerciais, assinaturas e direitos de acesso.
 
 A modelagem deverá aproveitar as decisões já consolidadas, sem reabri-las desnecessariamente. Alterações somente serão propostas quando necessárias para cobrir o escopo aprovado ou resolver uma lacuna identificada.
 

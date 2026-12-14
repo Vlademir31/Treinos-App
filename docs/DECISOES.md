@@ -257,3 +257,32 @@ Informações de saúde, deficiência, limitações e necessidades específicas 
 O acesso deverá ser restrito à finalidade profissional autorizada, respeitando consentimento, permissões, segurança e requisitos da LGPD.
 
 O sistema deverá preservar a origem, a autorização e a rastreabilidade dos acessos e registros pertinentes.
+
+## DEC-023 — Modelo comercial Freemium e planos de acesso
+
+Status: Aprovada.
+
+A plataforma adotará um modelo comercial Freemium, combinando acesso gratuito e modalidades de assinatura.
+
+Serão consideradas quatro famílias iniciais de planos:
+
+- Individual Free: acesso gratuito aos recursos pessoais essenciais.
+- Individual Plus: recursos individuais ampliados.
+- Professional: recursos destinados à atuação de profissionais independentes, incluindo instrutores e nutricionistas.
+- Academy: recursos destinados à gestão de academias e organizações.
+
+Os planos representam modalidades comerciais e não deverão ser confundidos com identidade, papéis, permissões ou vínculos organizacionais.
+
+A conta pessoal deverá permanecer independente da contratação de uma assinatura. Uma mesma pessoa poderá possuir vínculos com diferentes profissionais e organizações, respeitando os respectivos contextos e permissões.
+
+A liberação efetiva de recursos deverá considerar os direitos de acesso provenientes do plano contratado, dos vínculos vigentes e das permissões aplicáveis. O sistema deverá evitar cobranças duplicadas quando uma funcionalidade já estiver disponibilizada à pessoa por meio de um vínculo ou contexto organizacional.
+
+As regras comerciais deverão ser configuráveis, evitando que planos, limites e funcionalidades fiquem espalhados ou fixados diretamente nas regras de negócio.
+
+A plataforma deverá prever gestão de assinaturas e seu ciclo de vida, incluindo contratação, pagamentos, renovação, cancelamento e inadimplência. As regras específicas de cobrança, períodos de validade, tolerâncias e restrições serão detalhadas em etapa própria.
+
+O encerramento de uma assinatura ou de um vínculo profissional ou organizacional não deverá apagar a conta pessoal nem o histórico pertencente ao usuário.
+
+Segurança, privacidade, proteção de dados pessoais, acessibilidade e requisitos essenciais de proteção dos usuários deverão ser aplicados transversalmente, sem depender da modalidade comercial contratada.
+
+Preços, períodos de teste, descontos, limites quantitativos e a distribuição definitiva de funcionalidades entre os planos permanecerão pendentes de estudo de custos e viabilidade comercial.

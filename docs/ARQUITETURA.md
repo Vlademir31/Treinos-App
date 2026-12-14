@@ -494,3 +494,63 @@ Antes de iniciar a implementação do domínio, deverão ser detalhados:
 - Regras de preservação dos históricos.
 
 A implementação deverá ocorrer progressivamente, com testes e documentação atualizada em cada etapa.
+
+## 19. Modelo comercial, assinaturas e direitos de acesso
+
+A plataforma adotará um modelo Freemium, com quatro famílias iniciais de planos: Individual Free, Individual Plus, Professional e Academy.
+
+As modalidades comerciais deverão atender aos diferentes contextos de utilização sem comprometer a identidade individual, a separação dos dados ou as regras de autorização.
+
+### 19.1. Separação dos conceitos
+
+A arquitetura deverá tratar separadamente:
+
+- Conta e identidade da pessoa.
+- Papéis e responsabilidades exercidos.
+- Vínculos com profissionais e organizações.
+- Permissões concedidas em cada contexto.
+- Plano comercial contratado.
+- Assinatura e respectivo ciclo de vida.
+- Direitos de acesso efetivamente disponíveis.
+
+Um plano comercial não deverá conceder automaticamente permissões profissionais ou administrativas. Da mesma forma, um papel ou vínculo não deverá representar, por si só, uma assinatura paga.
+
+### 19.2. Composição dos direitos de acesso
+
+A autorização efetiva deverá considerar os direitos disponibilizados por diferentes origens, como:
+
+- Plano individual da pessoa.
+- Assinatura de um profissional.
+- Plano ou contratação da organização.
+- Vínculo vigente e permissões específicas.
+- Regras de segurança e restrições aplicáveis.
+
+A composição desses direitos deverá evitar cobranças duplicadas por recursos já disponibilizados em outro contexto autorizado.
+
+A resolução de permissões deverá preservar o isolamento entre pessoas, profissionais e organizações.
+
+### 19.3. Configuração comercial
+
+Planos, funcionalidades, limites e condições comerciais deverão ser configuráveis e possuir regras centralizadas.
+
+A arquitetura deverá permitir alterações comerciais futuras sem exigir modificações dispersas nas regras funcionais do domínio.
+
+A distribuição definitiva de funcionalidades e limites entre os planos será especificada após análise de custos, viabilidade e sustentabilidade operacional.
+
+### 19.4. Ciclo de vida das assinaturas
+
+A solução deverá prever os processos de contratação, pagamento, renovação, cancelamento e inadimplência.
+
+As regras de validade, tentativas de cobrança, períodos de tolerância, suspensão, reativação e encerramento deverão ser definidas antes da implementação.
+
+O provedor de pagamentos e os mecanismos de integração serão escolhidos em etapa própria.
+
+### 19.5. Continuidade dos dados e proteção do usuário
+
+O cancelamento de assinatura ou encerramento de vínculo não deverá eliminar a conta pessoal nem o histórico pertencente ao usuário.
+
+Os dados deverão continuar sujeitos às regras de privacidade, finalidade, retenção e direitos dos titulares.
+
+Segurança, privacidade, acessibilidade e proteção de dados pessoais constituem requisitos transversais da plataforma, não benefícios comerciais exclusivos de planos pagos.
+
+As definições desta seção representam diretrizes arquiteturais aprovadas. Não significam que planos, cobranças, assinaturas ou integrações financeiras estejam implementados.
