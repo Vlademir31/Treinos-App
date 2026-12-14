@@ -1,8 +1,8 @@
-﻿# Arquitetura do TreinosApp
+﻿# Arquitetura do Upgrade Fit
 
 ## 1. Visão geral
 
-O TreinosApp será uma aplicação multiplataforma para Web, Android e iOS, organizada em frontend, backend e banco de dados.
+O Upgrade Fit será uma aplicação multiplataforma para Web, Android e iOS, organizada em frontend, backend e banco de dados.
 
 A arquitetura deverá manter responsabilidades separadas, dependências controladas, segurança, integridade dos dados e possibilidade de evolução independente dos componentes.
 
